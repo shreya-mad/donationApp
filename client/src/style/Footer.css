@@ -1,0 +1,104 @@
+/* ================= FOOTER BASE ================= */
+
+.footer {
+  background: #16a34a;
+  padding: 8px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* ================= LEFT SIDE ================= */
+
+.footer-left {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+/* ICON BOX */
+.icon-box {
+  width: 40px;
+  height: 40px;
+  background: #1e293b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+  font-size: 15px;
+  color: white;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.icon-box:hover {
+  transform: translateY(-5px);
+  background: black;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* ================= RIGHT SIDE ================= */
+
+.footer-right {
+  color: black;
+  font-weight: 600;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+/* ================================================= */
+/* ================= RESPONSIVE ==================== */
+/* ================================================= */
+
+/* ===== Large Tablets ===== */
+@media (max-width: 992px) {
+  .footer {
+    padding: 18px 6%;
+  }
+
+  .icon-box {
+    width: 48px;
+    height: 48px;
+    font-size: 20px;
+  }
+}
+
+/* ===== Tablets ===== */
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 18px;
+  }
+
+  .footer-left {
+    justify-content: center;
+  }
+
+  .footer-right {
+    white-space: normal;
+    font-size: 14px;
+  }
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 480px) {
+
+  .icon-box {
+    width: 42px;
+    height: 42px;
+    font-size: 18px;
+    border-radius: 12px;
+  }
+
+  .footer-left {
+    gap: 14px;
+  }
+
+  .footer-right {
+    font-size: 13px;
+  }
+}
